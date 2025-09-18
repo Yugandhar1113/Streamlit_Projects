@@ -1,0 +1,12 @@
+{
+  "num_documents": 2225,
+  "num_features": 50000,
+  "accuracy": 0.9910112359550561,
+  "categories": [
+    "business",
+    "entertainment",
+    "politics",
+    "sport",
+    "tech"
+  ]
+}
